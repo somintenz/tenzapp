@@ -1,65 +1,383 @@
-import Image from "next/image";
-
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
+    <div className="min-h-screen bg-white dark:bg-zinc-950">
+      {/* Navigation */}
+      <nav className="fixed top-0 left-0 right-0 z-50 bg-white/80 dark:bg-zinc-950/80 backdrop-blur-md border-b border-zinc-200 dark:border-zinc-800">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="flex items-center justify-between h-16">
+            <div className="flex items-center gap-2">
+              <div className="w-8 h-8 bg-orange-500 rounded-full flex items-center justify-center">
+                <span className="text-white font-bold text-sm">T</span>
+              </div>
+              <span className="font-bold text-xl text-zinc-900 dark:text-white">TENZ</span>
+            </div>
+            <div className="hidden md:flex items-center gap-8">
+              <a href="#about" className="text-zinc-600 dark:text-zinc-400 hover:text-orange-500 transition-colors">소개</a>
+              <a href="#schedule" className="text-zinc-600 dark:text-zinc-400 hover:text-orange-500 transition-colors">스케줄</a>
+              <a href="#gallery" className="text-zinc-600 dark:text-zinc-400 hover:text-orange-500 transition-colors">갤러리</a>
+              <a href="#faq" className="text-zinc-600 dark:text-zinc-400 hover:text-orange-500 transition-colors">FAQ</a>
+            </div>
+            <a
+              href="#join"
+              className="bg-orange-500 hover:bg-orange-600 text-white px-5 py-2 rounded-full font-medium transition-colors"
+            >
+              가입하기
+            </a>
+          </div>
+        </div>
+      </nav>
+
+      {/* Hero Section */}
+      <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <div className="absolute inset-0 bg-gradient-to-br from-orange-500/10 via-transparent to-amber-500/10 dark:from-orange-500/5 dark:to-amber-500/5" />
+        <div className="absolute inset-0">
+          <div className="absolute top-20 left-10 w-72 h-72 bg-orange-400/20 rounded-full blur-3xl" />
+          <div className="absolute bottom-20 right-10 w-96 h-96 bg-amber-400/20 rounded-full blur-3xl" />
+        </div>
+        <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-20">
+          <div className="inline-flex items-center gap-2 bg-orange-100 dark:bg-orange-500/10 text-orange-600 dark:text-orange-400 px-4 py-2 rounded-full text-sm font-medium mb-6">
+            <span className="w-2 h-2 bg-orange-500 rounded-full animate-pulse" />
+            매주 토요일 오전 7시 러닝
+          </div>
+          <h1 className="text-5xl sm:text-6xl md:text-7xl font-bold text-zinc-900 dark:text-white mb-6 leading-tight">
+            함께 달리는
+            <br />
+            <span className="text-orange-500">즐거움</span>
           </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
+          <p className="text-xl text-zinc-600 dark:text-zinc-400 max-w-2xl mx-auto mb-10 leading-relaxed">
+            서울의 다양한 코스를 함께 달리며 건강한 라이프스타일과
+            <br className="hidden sm:block" />
+            소중한 커뮤니티를 만들어가는 TENZ 러닝크루입니다.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
+              href="#join"
+              className="bg-orange-500 hover:bg-orange-600 text-white px-8 py-4 rounded-full font-semibold text-lg transition-all hover:shadow-lg hover:shadow-orange-500/25"
             >
-              Templates
-            </a>{" "}
-            or the{" "}
+              크루 가입하기
+            </a>
             <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
+              href="#about"
+              className="border-2 border-zinc-300 dark:border-zinc-700 hover:border-orange-500 dark:hover:border-orange-500 text-zinc-900 dark:text-white px-8 py-4 rounded-full font-semibold text-lg transition-colors"
             >
-              Learning
-            </a>{" "}
-            center.
+              더 알아보기
+            </a>
+          </div>
+          <div className="mt-20 grid grid-cols-3 gap-8 max-w-lg mx-auto">
+            <div>
+              <div className="text-3xl sm:text-4xl font-bold text-zinc-900 dark:text-white">150+</div>
+              <div className="text-zinc-500 text-sm mt-1">크루원</div>
+            </div>
+            <div>
+              <div className="text-3xl sm:text-4xl font-bold text-zinc-900 dark:text-white">200+</div>
+              <div className="text-zinc-500 text-sm mt-1">런닝 세션</div>
+            </div>
+            <div>
+              <div className="text-3xl sm:text-4xl font-bold text-zinc-900 dark:text-white">5km</div>
+              <div className="text-zinc-500 text-sm mt-1">평균 거리</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* About Section */}
+      <section id="about" className="py-24 bg-zinc-50 dark:bg-zinc-900">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl sm:text-4xl font-bold text-zinc-900 dark:text-white mb-4">
+              TENZ는 이런 크루예요
+            </h2>
+            <p className="text-zinc-600 dark:text-zinc-400 max-w-2xl mx-auto">
+              단순히 달리는 것을 넘어, 함께하는 가치를 추구합니다
+            </p>
+          </div>
+          <div className="grid md:grid-cols-3 gap-8">
+            <FeatureCard
+              icon={
+                <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                </svg>
+              }
+              title="모든 레벨 환영"
+              description="처음 시작하는 분부터 마라톤 완주자까지, 모든 레벨의 러너를 환영합니다. 페이스 그룹으로 나눠 모두가 즐길 수 있어요."
+            />
+            <FeatureCard
+              icon={
+                <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+              }
+              title="다양한 코스"
+              description="한강, 남산, 올림픽공원 등 서울의 아름다운 러닝 코스를 매주 새롭게 탐험합니다."
+            />
+            <FeatureCard
+              icon={
+                <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              }
+              title="즐거운 소셜"
+              description="런닝 후 함께하는 브런치, 월간 파티, 마라톤 원정 등 다양한 소셜 활동을 즐겨요."
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* Schedule Section */}
+      <section id="schedule" className="py-24 bg-white dark:bg-zinc-950">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl sm:text-4xl font-bold text-zinc-900 dark:text-white mb-4">
+              Weekly Schedule
+            </h2>
+            <p className="text-zinc-600 dark:text-zinc-400 max-w-2xl mx-auto">
+              매주 정기 런닝과 함께 다양한 프로그램을 운영합니다
+            </p>
+          </div>
+          <div className="grid md:grid-cols-2 gap-6">
+            <ScheduleCard
+              day="토요일"
+              time="오전 7:00"
+              title="주간 정기 런닝"
+              description="5km ~ 10km 코스 러닝. 페이스별 그룹으로 진행됩니다."
+              location="장소: 매주 변경 (카카오톡 공지)"
+              isMain
+            />
+            <ScheduleCard
+              day="수요일"
+              time="저녁 7:30"
+              title="야간 러닝"
+              description="퇴근 후 가볍게 즐기는 5km 러닝"
+              location="장소: 여의도 한강공원"
+            />
+            <ScheduleCard
+              day="매월 첫째 주"
+              time="토요일"
+              title="롱런 데이"
+              description="10km 이상 장거리 러닝 (선택 참여)"
+              location="장소: 별도 공지"
+            />
+            <ScheduleCard
+              day="매월 마지막 주"
+              time="토요일 런닝 후"
+              title="브런치 모임"
+              description="런닝 후 함께하는 브런치 & 네트워킹"
+              location="장소: 근처 카페/레스토랑"
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* Gallery Section */}
+      <section id="gallery" className="py-24 bg-zinc-50 dark:bg-zinc-900">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl sm:text-4xl font-bold text-zinc-900 dark:text-white mb-4">
+              함께한 순간들
+            </h2>
+            <p className="text-zinc-600 dark:text-zinc-400 max-w-2xl mx-auto">
+              TENZ와 함께 만들어가는 추억들
+            </p>
+          </div>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+            {[1, 2, 3, 4, 5, 6, 7, 8].map((i) => (
+              <div
+                key={i}
+                className={`relative overflow-hidden rounded-2xl bg-gradient-to-br from-orange-400 to-amber-500 ${
+                  i === 1 || i === 6 ? "md:col-span-2 md:row-span-2 aspect-square" : "aspect-square"
+                }`}
+              >
+                <div className="absolute inset-0 flex items-center justify-center">
+                  <span className="text-white/50 text-4xl font-bold">{i}</span>
+                </div>
+              </div>
+            ))}
+          </div>
+          <div className="text-center mt-8">
+            <a
+              href="https://instagram.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 text-orange-500 hover:text-orange-600 font-medium"
+            >
+              인스타그램에서 더 보기
+              <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ Section */}
+      <section id="faq" className="py-24 bg-white dark:bg-zinc-950">
+        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl sm:text-4xl font-bold text-zinc-900 dark:text-white mb-4">
+              자주 묻는 질문
+            </h2>
+          </div>
+          <div className="space-y-4">
+            <FAQItem
+              question="러닝 초보자도 참여할 수 있나요?"
+              answer="물론이죠! TENZ는 모든 레벨의 러너를 환영합니다. 5km를 처음 도전하시는 분부터 풀마라톤 완주자까지 다양한 멤버들이 함께합니다. 페이스별로 그룹을 나눠 모두가 즐겁게 달릴 수 있어요."
+            />
+            <FAQItem
+              question="가입비나 월회비가 있나요?"
+              answer="기본 러닝 참여는 무료입니다! 다만, 크루 유니폼, 마라톤 원정, 특별 이벤트 등은 별도 비용이 발생할 수 있어요."
+            />
+            <FAQItem
+              question="어떻게 가입하나요?"
+              answer="아래 가입하기 버튼을 클릭하시면 카카오톡 오픈채팅방 링크로 연결됩니다. 간단한 자기소개 후 바로 다음 러닝에 참여하실 수 있어요!"
+            />
+            <FAQItem
+              question="준비물이 따로 있나요?"
+              answer="편한 러닝화와 운동복만 준비해주세요. 물은 코스에 따라 개인이 준비하시거나 크루에서 제공합니다."
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* Join Section */}
+      <section id="join" className="py-24 bg-gradient-to-br from-orange-500 to-amber-500">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6">
+            함께 달릴 준비 되셨나요?
+          </h2>
+          <p className="text-white/90 text-lg mb-10 max-w-2xl mx-auto">
+            TENZ와 함께라면 러닝이 더 즐거워집니다.
+            <br />
+            지금 바로 가입하고 이번 주 토요일에 만나요!
+          </p>
+          <a
+            href="https://open.kakao.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-3 bg-white text-orange-600 px-8 py-4 rounded-full font-semibold text-lg hover:shadow-xl transition-shadow"
+          >
+            <svg className="w-6 h-6" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 3C6.477 3 2 6.463 2 10.692c0 2.633 1.737 4.958 4.359 6.313-.144.531-.548 2.044-.576 2.228-.04.26.096.257.203.187.084-.055 2.635-1.75 3.699-2.456.42.061.858.093 1.315.093 5.523 0 10-3.463 10-7.692C22 6.463 17.523 3 12 3z" />
+            </svg>
+            카카오톡으로 가입하기
+          </a>
+          <p className="text-white/70 text-sm mt-6">
+            * 오픈채팅방 링크로 연결됩니다
           </p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </section>
+
+      {/* Footer */}
+      <footer className="bg-zinc-900 dark:bg-black py-12">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="flex flex-col md:flex-row items-center justify-between gap-6">
+            <div className="flex items-center gap-2">
+              <div className="w-8 h-8 bg-orange-500 rounded-full flex items-center justify-center">
+                <span className="text-white font-bold text-sm">T</span>
+              </div>
+              <span className="font-bold text-xl text-white">TENZ Running Crew</span>
+            </div>
+            <div className="flex items-center gap-6">
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="text-zinc-400 hover:text-white transition-colors">
+                <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                </svg>
+              </a>
+              <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" className="text-zinc-400 hover:text-white transition-colors">
+                <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div className="border-t border-zinc-800 mt-8 pt-8 text-center">
+            <p className="text-zinc-500 text-sm">
+              © 2026 TENZ Running Crew. All rights reserved.
+            </p>
+          </div>
         </div>
-      </main>
+      </footer>
     </div>
+  );
+}
+
+interface FeatureCardProps {
+  icon: React.ReactNode;
+  title: string;
+  description: string;
+}
+
+function FeatureCard({ icon, title, description }: FeatureCardProps) {
+  return (
+    <div className="bg-white dark:bg-zinc-800 p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+      <div className="w-12 h-12 bg-orange-100 dark:bg-orange-500/10 rounded-xl flex items-center justify-center text-orange-500 mb-5">
+        {icon}
+      </div>
+      <h3 className="text-xl font-semibold text-zinc-900 dark:text-white mb-3">{title}</h3>
+      <p className="text-zinc-600 dark:text-zinc-400 leading-relaxed">{description}</p>
+    </div>
+  );
+}
+
+interface ScheduleCardProps {
+  day: string;
+  time: string;
+  title: string;
+  description: string;
+  location: string;
+  isMain?: boolean;
+}
+
+function ScheduleCard({ day, time, title, description, location, isMain }: ScheduleCardProps) {
+  return (
+    <div
+      className={`p-6 rounded-2xl border ${
+        isMain
+          ? "bg-orange-50 dark:bg-orange-500/10 border-orange-200 dark:border-orange-500/20"
+          : "bg-white dark:bg-zinc-900 border-zinc-200 dark:border-zinc-800"
+      }`}
+    >
+      <div className="flex items-center gap-3 mb-4">
+        <span
+          className={`px-3 py-1 rounded-full text-sm font-medium ${
+            isMain
+              ? "bg-orange-500 text-white"
+              : "bg-zinc-100 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-400"
+          }`}
+        >
+          {day}
+        </span>
+        <span className="text-zinc-500 dark:text-zinc-400 text-sm">{time}</span>
+      </div>
+      <h3 className="text-lg font-semibold text-zinc-900 dark:text-white mb-2">{title}</h3>
+      <p className="text-zinc-600 dark:text-zinc-400 text-sm mb-3">{description}</p>
+      <p className="text-zinc-500 dark:text-zinc-500 text-xs">{location}</p>
+    </div>
+  );
+}
+
+interface FAQItemProps {
+  question: string;
+  answer: string;
+}
+
+function FAQItem({ question, answer }: FAQItemProps) {
+  return (
+    <details className="group bg-zinc-50 dark:bg-zinc-900 rounded-xl">
+      <summary className="flex items-center justify-between cursor-pointer p-6 list-none">
+        <span className="font-medium text-zinc-900 dark:text-white">{question}</span>
+        <svg
+          className="w-5 h-5 text-zinc-500 group-open:rotate-180 transition-transform"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+        </svg>
+      </summary>
+      <div className="px-6 pb-6">
+        <p className="text-zinc-600 dark:text-zinc-400 leading-relaxed">{answer}</p>
+      </div>
+    </details>
   );
 }
