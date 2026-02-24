@@ -47,7 +47,7 @@ export default function Home() {
           <p className="text-xl text-zinc-600 dark:text-zinc-400 max-w-2xl mx-auto mb-10 leading-relaxed">
             서울의 다양한 코스를 함께 달리며 건강한 라이프스타일과
             <br className="hidden sm:block" />
-            소중한 커뮤니티를 만들어가는 TENZ 러닝크루입니다.
+            소중한 커뮤니티를 만들어가는 runclub 러닝크루입니다.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
@@ -85,7 +85,7 @@ export default function Home() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl sm:text-4xl font-bold text-zinc-900 dark:text-white mb-4">
-              TENZ는 이런 크루예요
+              runclub은 이런 크루예요
             </h2>
             <p className="text-zinc-600 dark:text-zinc-400 max-w-2xl mx-auto">
               단순히 달리는 것을 넘어, 함께하는 가치를 추구합니다
@@ -177,7 +177,7 @@ export default function Home() {
               함께한 순간들
             </h2>
             <p className="text-zinc-600 dark:text-zinc-400 max-w-2xl mx-auto">
-              TENZ와 함께 만들어가는 추억들
+              runclub과 함께 만들어가는 추억들
             </p>
           </div>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
@@ -221,7 +221,7 @@ export default function Home() {
           <div className="space-y-4">
             <FAQItem
               question="러닝 초보자도 참여할 수 있나요?"
-              answer="물론이죠! TENZ는 모든 레벨의 러너를 환영합니다. 5km를 처음 도전하시는 분부터 풀마라톤 완주자까지 다양한 멤버들이 함께합니다. 페이스별로 그룹을 나눠 모두가 즐겁게 달릴 수 있어요."
+              answer="물론이죠! runclub은 모든 레벨의 러너를 환영합니다. 5km를 처음 도전하시는 분부터 풀마라톤 완주자까지 다양한 멤버들이 함께합니다. 페이스별로 그룹을 나눠 모두가 즐겁게 달릴 수 있어요."
             />
             <FAQItem
               question="가입비나 월회비가 있나요?"
@@ -246,7 +246,7 @@ export default function Home() {
             함께 달릴 준비 되셨나요?
           </h2>
           <p className="text-white/90 text-lg mb-10 max-w-2xl mx-auto">
-            TENZ와 함께라면 러닝이 더 즐거워집니다.
+            runclub과 함께라면 러닝이 더 즐거워집니다.
             <br />
             지금 바로 가입하고 이번 주 토요일에 만나요!
           </p>
@@ -275,7 +275,7 @@ export default function Home() {
               <div className="w-8 h-8 bg-orange-500 rounded-full flex items-center justify-center">
                 <span className="text-white font-bold text-sm">T</span>
               </div>
-              <span className="font-bold text-xl text-white">TENZ Running Crew</span>
+              <span className="font-bold text-xl text-white">runclub Running Crew</span>
             </div>
             <div className="flex items-center gap-6">
               <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="text-zinc-400 hover:text-white transition-colors">
@@ -297,7 +297,7 @@ export default function Home() {
           </div>
           <div className="border-t border-zinc-800 mt-8 pt-8 text-center">
             <p className="text-zinc-500 text-sm">
-              © 2026 TENZ Running Crew. All rights reserved.
+              © 2026 runclub Running Crew. All rights reserved.
             </p>
           </div>
         </div>

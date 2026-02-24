@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "TENZ Running Crew | 함께 달리는 즐거움",
-  description: "서울에서 함께 달리는 러닝크루, TENZ. 매주 새로운 코스와 함께 건강한 라이프스타일을 만들어가세요.",
+  title: "runclub Running Crew | 함께 달리는 즐거움",
+  description: "서울에서 함께 달리는 러닝크루, runclub. 매주 새로운 코스와 함께 건강한 라이프스타일을 만들어가세요.",
 };
 
 export default function RootLayout({
