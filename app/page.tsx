@@ -1,6 +1,30 @@
 export default function Home() {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "SportsOrganization",
+    name: "runclub Running Crew",
+    description: "서울에서 함께 달리는 러닝크루, runclub. 매주 새로운 코스와 함께 건강한 라이프스타일을 만들어가세요.",
+    url: "https://tenzapp.netlify.app",
+    logo: "https://tenzapp.netlify.app/logo.png",
+    sameAs: [
+      "https://instagram.com/runclub",
+      "https://threads.net/runclub",
+      "https://youtube.com/runclub",
+    ],
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: "서울",
+      addressCountry: "KR",
+    },
+    sport: "Running",
+  };
+
   return (
     <div className="min-h-screen bg-white dark:bg-zinc-950">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       {/* Navigation */}
       <nav className="fixed top-0 left-0 right-0 z-50 bg-white/80 dark:bg-zinc-950/80 backdrop-blur-md border-b border-zinc-200 dark:border-zinc-800">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -61,6 +85,17 @@ export default function Home() {
               className="border-2 border-zinc-300 dark:border-zinc-700 hover:border-orange-500 dark:hover:border-orange-500 text-zinc-900 dark:text-white px-8 py-4 rounded-full font-semibold text-lg transition-colors"
             >
               더 알아보기
+            </a>
+            <a
+              href="https://threads.net"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-center gap-2 border-2 border-zinc-300 dark:border-zinc-700 hover:border-orange-500 dark:hover:border-orange-500 text-zinc-900 dark:text-white px-8 py-4 rounded-full font-semibold text-lg transition-colors"
+            >
+              <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.59 12c.025 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.96-.065-1.182.408-2.256 1.332-3.023.88-.73 2.088-1.146 3.594-1.236 1.1-.066 2.122.04 3.04.282-.058-.797-.322-1.422-.784-1.858-.58-.548-1.453-.825-2.597-.825h-.076c-.873.012-1.588.208-2.124.586-.47.33-.751.78-.837 1.34l-2.111-.352c.171-1.03.672-1.878 1.49-2.525.935-.738 2.163-1.126 3.655-1.156h.09c1.712 0 3.066.473 4.021 1.405.916.895 1.39 2.15 1.412 3.733l.003.087c.004.08.004.155.004.232 0 .08 0 .153-.004.226l-.003.09c1.065.552 1.9 1.31 2.474 2.25.797 1.31 1.062 2.81.77 4.336-.393 2.05-1.603 3.77-3.502 4.983-1.69 1.078-3.782 1.632-6.224 1.648zm.447-7.594c1.18-.072 2.065-.467 2.632-1.174.476-.593.77-1.418.872-2.455-.678-.144-1.406-.205-2.167-.162-1.038.062-1.856.333-2.432.805-.506.413-.76.947-.731 1.543.039.762.464 1.364 1.198 1.694.51.23 1.12.308 1.744.268l-.116-.52z" />
+              </svg>
+              Threads
             </a>
           </div>
           <div className="mt-20 grid grid-cols-3 gap-8 max-w-lg mx-auto">
